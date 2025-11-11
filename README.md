@@ -1,3 +1,6 @@
+----------
+more changes
+even more
 <div align="center">
    <img align="center" width="128px" src="crates/gitbutler-tauri/icons/128x128@2x.png" />
 	<h1 align="center"><b>GitButler</b></h1>
