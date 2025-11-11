@@ -57,6 +57,9 @@ For examples see `but rub --help`."
         /// Enable verbose output showing detailed push information
         #[clap(long, short = 'v')]
         verbose: bool,
+        /// Enable dry run mode, which will not actually push the stack
+        #[clap(long, short = 'n')]
+        dry_run: bool,
     },
     /// Starts up the MCP server.
     Mcp {
