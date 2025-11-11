@@ -1,0 +1,199 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1238e939_272d6246",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-11-11T10:57:41Z",
+      "side": 1,
+      "message": "```suggestion\nAdd push command\n```",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 3
+      },
+      "revId": "27db9945f4d27b6f6cf5ca6f31c02dde1b28c688",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2204a083_fdda25e1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-11-11T10:57:41Z",
+      "side": 1,
+      "message": "Hey @schacon@gmail.com, thanks for using GerritHub for you reviews 🙂\nHope you\u0027ll enjoy it and feel free to raise bugs in case something isn\u0027t right, using the top-right 🐞 icon.",
+      "revId": "27db9945f4d27b6f6cf5ca6f31c02dde1b28c688",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "393d6879_6f4331ad",
+        "filename": "crates/but/src/push.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-11-11T10:57:41Z",
+      "side": 1,
+      "message": "nit: line with empty spaces\n\n\n\n```suggestion\n\n```",
+      "range": {
+        "startLine": 40,
+        "startChar": 0,
+        "endLine": 40,
+        "endChar": 4
+      },
+      "revId": "27db9945f4d27b6f6cf5ca6f31c02dde1b28c688",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65b5a5c7_df3a2c04",
+        "filename": "crates/but/src/push.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-11-11T10:57:41Z",
+      "side": 1,
+      "message": "nit: line with empty spaces",
+      "range": {
+        "startLine": 55,
+        "startChar": 0,
+        "endLine": 55,
+        "endChar": 16
+      },
+      "revId": "27db9945f4d27b6f6cf5ca6f31c02dde1b28c688",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "78917cfb_901c4adf",
+        "filename": "crates/but/src/push.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-11-11T10:57:41Z",
+      "side": 1,
+      "message": "What if the result isn\u0027t `Ok` or `Rejected`? E.g. internal errors or other.",
+      "revId": "27db9945f4d27b6f6cf5ca6f31c02dde1b28c688",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c9a5a9d_636c9398",
+        "filename": "crates/but/src/push.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-11-11T10:57:41Z",
+      "side": 1,
+      "message": "nit: line with empty spaces",
+      "range": {
+        "startLine": 65,
+        "startChar": 0,
+        "endLine": 65,
+        "endChar": 16
+      },
+      "revId": "27db9945f4d27b6f6cf5ca6f31c02dde1b28c688",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ccdc1d4_b45e4b72",
+        "filename": "crates/but/src/push.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-11-11T10:57:41Z",
+      "side": 1,
+      "message": "nit: line with empty spaces",
+      "range": {
+        "startLine": 97,
+        "startChar": 0,
+        "endLine": 97,
+        "endChar": 4
+      },
+      "revId": "27db9945f4d27b6f6cf5ca6f31c02dde1b28c688",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e3c58d9_e3d17ea9",
+        "filename": "crates/but/src/push.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-11-11T10:57:41Z",
+      "side": 1,
+      "message": "nit: line with empty spaces",
+      "range": {
+        "startLine": 112,
+        "startChar": 0,
+        "endLine": 112,
+        "endChar": 8
+      },
+      "revId": "27db9945f4d27b6f6cf5ca6f31c02dde1b28c688",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07245fb6_52b0853f",
+        "filename": "crates/but/src/push.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2025-11-11T10:57:41Z",
+      "side": 1,
+      "message": "nit: line with empty spaces",
+      "range": {
+        "startLine": 117,
+        "startChar": 0,
+        "endLine": 117,
+        "endChar": 4
+      },
+      "revId": "27db9945f4d27b6f6cf5ca6f31c02dde1b28c688",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    }
+  ]
+}
