@@ -20,7 +20,7 @@ tauri-build = { version = "2.3.1", features = [] }
 [dependencies]
 anyhow = "1.0.98"
 backtrace = { version = "0.3.74", optional = true }
-console-subscriber = "0.4.1"
+console-subscriber = "0.5.0"
 git2.workspace = true
 gix = { workspace = true, features = [
     "max-performance",
