@@ -82,7 +82,7 @@ jobs:
         run: pnpm build:desktop
       - name: Run Playwright tests
         run: pnpm exec turbo run test:e2e:playwright
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: ${{ !cancelled() }}
         with:
           name: playwright-report
