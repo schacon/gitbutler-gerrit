@@ -42,6 +42,22 @@ For examples see `but rub --help`."
         /// The target entity to combine with the source
         target: String,
     },
+    /// Push a stack to the remote repository.
+    Push {
+        /// The ID of the stack to push
+        stack_id: String,
+        /// The branch name to push to
+        branch: String,
+        /// Force push even if it would cause a non-fast-forward update
+        #[clap(long, short = 'f')]
+        force: bool,
+        /// Skip force push protection checks
+        #[clap(long)]
+        skip_force_push_protection: bool,
+        /// Enable verbose output showing detailed push information
+        #[clap(long, short = 'v')]
+        verbose: bool,
+    },
     /// Starts up the MCP server.
     Mcp {
         /// Starts the internal MCP server which has more granular tools.
@@ -72,6 +88,8 @@ pub enum CommandName {
     Status,
     #[clap(alias = "rub")]
     Rub,
+    #[clap(alias = "push")]
+    Push,
     #[clap(
         alias = "claude-pre-tool",
         alias = "claudepretool",

@@ -12,6 +12,7 @@ mod log;
 mod mcp;
 mod mcp_internal;
 mod metrics;
+mod push;
 mod rub;
 mod status;
 
@@ -97,6 +98,28 @@ async fn main() -> Result<()> {
             }
             metrics_if_configured(app_settings, CommandName::Rub, props(start, &result)).ok();
             Ok(())
+        }
+        Subcommands::Push {
+            stack_id,
+            branch,
+            force,
+            skip_force_push_protection,
+            verbose,
+        } => {
+            let result = push::handle_push(
+                &args.current_dir,
+                args.json,
+                stack_id,
+                branch,
+                *force,
+                *skip_force_push_protection,
+                *verbose,
+            );
+            if let Err(e) = &result {
+                eprintln!("Push failed: {} {}", e, e.root_cause());
+            }
+            metrics_if_configured(app_settings, CommandName::Push, props(start, &result)).ok();
+            result
         }
     }
 }
