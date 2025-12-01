@@ -15,7 +15,7 @@ publish = false
 serde.workspace = true
 tokio = { workspace = true, features = ["full"] }
 anyhow.workspace = true
-serde_json = "1.0.142"
+serde_json = "1.0.145"
 tracing.workspace = true
 
 but-settings.workspace = true
@@ -61,4 +61,4 @@ gitbutler-id.workspace = true
 uuid.workspace = true
 
 [dev-dependencies]
-insta = { version = "1.43.1", features = ["json"] }
+insta = { version = "1.44.3", features = ["json"] }

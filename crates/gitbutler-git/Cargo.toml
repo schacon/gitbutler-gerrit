@@ -63,7 +63,7 @@ windows = { version = "0.61.3", features = [
 tokio = { workspace = true, optional = true, features = ["sync"] }
 
 [dev-dependencies]
-assert_cmd = "2.0.17"
+assert_cmd = "2.1.1"
 tokio = { workspace = true, features = ["macros", "rt-multi-thread"] }
 
 [lints.clippy]
