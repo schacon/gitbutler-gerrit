@@ -6,7 +6,7 @@ authors = ["GitButler <gitbutler@gitbutler.com>"]
 publish = false
 
 [dependencies]
-anyhow = "1.0.98"
+anyhow = "1.0.100"
 git2.workspace = true
 gix.workspace = true
 tracing.workspace = true
@@ -15,4 +15,4 @@ but-db.workspace = true
 but-settings.workspace = true
 but-graph.workspace = true
 #but-graph.workspace = true
-bstr = "1.11.1"
+bstr = "1.12.1"
