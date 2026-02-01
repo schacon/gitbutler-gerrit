@@ -11,9 +11,9 @@ doctest = false
 [dependencies]
 gitbutler-sync.workspace = true
 gitbutler-oplog.workspace = true
-anyhow = "1.0.98"
+anyhow = "1.0.100"
 tokio = { workspace = true, features = ["macros", "sync"] }
-tokio-util = "0.7.16"
+tokio-util = "0.7.18"
 tracing.workspace = true
 gix = { workspace = true, features = ["excludes"] }
 gitbutler-command-context.workspace = true
